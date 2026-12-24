@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workout Log</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Workout Log</h1>
+      <p>Record your lifts and see your totals and personal records.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add a workout</h2>
+      <!-- novalidate: the server does the validation and its message is shown below -->
+      <form id="workout-form" novalidate>
+        <label class="wide">Date <input type="date" name="date"></label>
+        <label class="wide">Exercise <input type="text" name="exercise" placeholder="Bench press"></label>
+        <label>Sets <input type="number" name="sets" inputmode="numeric"></label>
+        <label>Reps <input type="number" name="reps" inputmode="numeric"></label>
+        <label>Weight (lb) <input type="number" name="weight" inputmode="decimal" step="any"></label>
+        <button type="submit">Add workout</button>
+      </form>
+      <p id="message" role="alert"></p>
+    </section>
+
+    <section class="card">
+      <h2>Totals</h2>
+      <dl id="totals">
+        <div><dt>Entries</dt><dd id="total-workouts">0</dd></div>
+        <div><dt>Sets</dt><dd id="total-sets">0</dd></div>
+        <div><dt>Reps</dt><dd id="total-reps">0</dd></div>
+        <div><dt>Volume (lb)</dt><dd id="total-volume">0</dd></div>
+      </dl>
+      <h2>Personal records</h2>
+      <ul id="records"></ul>
+    </section>
+
+    <section class="card history">
+      <h2>History</h2>
+      <ul id="history"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
