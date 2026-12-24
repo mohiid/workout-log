@@ -3,7 +3,7 @@
 A web app that records strength workouts and shows totals and personal records.
 
 - Group members: Mohid Choudhry
-- Link:
+- Link: https://workout-log-one-sand.vercel.app/
 
 ## Run locally
 
